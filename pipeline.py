@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import subprocess
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -603,6 +604,45 @@ def cmd_export(_args) -> None:
     log(f"Export: {len(qualified)} leads -> {day_file.name} | {len(log_lines)} log lines")
 
 
+def cmd_publish(_args) -> None:
+    """Export data then git add / commit / push to origin main."""
+    cmd_export(_args)
+
+    def git(*args: str) -> str:
+        result = subprocess.run(
+            ["git", *args],
+            cwd=HERE,
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode != 0:
+            raise RuntimeError(f"git {' '.join(args)} failed:\n{result.stderr.strip()}")
+        return result.stdout.strip()
+
+    today = date.today().isoformat()
+
+    # Stage only the files the pipeline touches
+    git("add",
+        "companies.json",
+        "frontend/public/data/companies.json",
+        "frontend/public/data/profile.json",
+        f"frontend/public/data/leads/{today}.json",
+        "frontend/public/data/leads/index.json",
+        "frontend/public/data/logs/recent.json",
+    )
+
+    # Check if there's anything to commit
+    status = git("status", "--porcelain")
+    if not status:
+        log("Publish: nothing changed, skipping commit.")
+        return
+
+    commit_msg = f"pipeline: daily update {today}"
+    git("commit", "-m", commit_msg)
+    git("push", "origin", "HEAD")
+    log(f"Publish: pushed '{commit_msg}' to origin")
+
+
 # ---------------------------------------------------------------------------
 # CLI
 # ---------------------------------------------------------------------------
@@ -626,6 +666,7 @@ def main() -> None:
     sub.add_parser("archive").set_defaults(func=cmd_archive)
     sub.add_parser("refresh-tiers").set_defaults(func=cmd_refresh_tiers)
     sub.add_parser("export").set_defaults(func=cmd_export)
+    sub.add_parser("publish").set_defaults(func=cmd_publish)
 
     args = p.parse_args()
     args.func(args)
