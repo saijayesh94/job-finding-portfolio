@@ -1,0 +1,751 @@
+{
+  "companies": {
+    "octostar": {
+      "name": "Octostar",
+      "slug": "octostar",
+      "sector": "AI/GenAI",
+      "geography": "Ireland",
+      "domain": "octostar.ai",
+      "funding": {
+        "date": "2026-04-15",
+        "round": "Seed Extension",
+        "amount": "€6.1M",
+        "amount_usd_est": 6500000,
+        "source_title": "Ireland's Octostar closes Seed extension round at €6.1 million",
+        "source_url": "https://www.eu-startups.com/2026/04/irelands-octostar-closes-seed-extension-round-at-e6-1-million-for-its-sovereign-ai-native-intelligence-platform/",
+        "source_feed": "EU-Startups"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285042+00:00"
+    },
+    "callosum": {
+      "name": "Callosum",
+      "slug": "callosum",
+      "sector": "Infrastructure",
+      "geography": "UK",
+      "domain": "callosum.ai",
+      "funding": {
+        "date": "2026-04-16",
+        "round": "Strategic (UK Sovereign AI Fund)",
+        "amount": "up to £20M",
+        "amount_usd_est": 27000000,
+        "source_title": "UK Launches £500M Sovereign AI Unit — Callosum first equity investment",
+        "source_url": "https://tech-insider.org/uk-sovereign-ai-fund-500-million-2026/",
+        "source_feed": "Tech Insider"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285105+00:00"
+    },
+    "prima-mente": {
+      "name": "Prima Mente",
+      "slug": "prima-mente",
+      "sector": "HealthTech",
+      "geography": "UK",
+      "domain": "primamente.com",
+      "funding": {
+        "date": "2026-04-16",
+        "round": "Compute access (UK Sovereign AI Fund)",
+        "amount": null,
+        "source_title": "UK Sovereign AI Fund supports Prima Mente — biological foundation models",
+        "source_url": "https://tech-insider.org/uk-sovereign-ai-fund-500-million-2026/",
+        "source_feed": "Tech Insider"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285118+00:00"
+    },
+    "cosine": {
+      "name": "Cosine",
+      "slug": "cosine",
+      "sector": "AI/GenAI",
+      "geography": "UK",
+      "domain": "cosine.sh",
+      "funding": {
+        "date": "2026-04-16",
+        "round": "Compute access (UK Sovereign AI Fund)",
+        "amount": null,
+        "source_title": "UK Sovereign AI Fund supports Cosine — world simulation",
+        "source_url": "https://tech-insider.org/uk-sovereign-ai-fund-500-million-2026/",
+        "source_feed": "Tech Insider"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285127+00:00"
+    },
+    "cursive": {
+      "name": "Cursive",
+      "slug": "cursive",
+      "sector": "AI/GenAI",
+      "geography": "UK",
+      "domain": "cursive.so",
+      "funding": {
+        "date": "2026-04-16",
+        "round": "Compute access (UK Sovereign AI Fund)",
+        "amount": null,
+        "source_title": "UK Sovereign AI Fund supports Cursive — agentic AI",
+        "source_url": "https://tech-insider.org/uk-sovereign-ai-fund-500-million-2026/",
+        "source_feed": "Tech Insider"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285136+00:00"
+    },
+    "doubleword": {
+      "name": "Doubleword",
+      "slug": "doubleword",
+      "sector": "Infrastructure",
+      "geography": "UK",
+      "domain": "doubleword.ai",
+      "funding": {
+        "date": "2026-04-16",
+        "round": "Compute access (UK Sovereign AI Fund)",
+        "amount": null,
+        "source_title": "UK Sovereign AI Fund supports Doubleword — sovereign inference infrastructure",
+        "source_url": "https://tech-insider.org/uk-sovereign-ai-fund-500-million-2026/",
+        "source_feed": "Tech Insider"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285145+00:00"
+    },
+    "ineffable-intelligence": {
+      "name": "Ineffable Intelligence",
+      "slug": "ineffable-intelligence",
+      "sector": "AI/GenAI",
+      "geography": "UK",
+      "domain": "ineffable.com",
+      "funding": {
+        "date": "2026-04-27",
+        "round": "Seed",
+        "amount": "$1.1B",
+        "amount_usd_est": 1100000000,
+        "source_title": "Former Google DeepMind researcher's AI startup raises record $1.1B seed",
+        "source_url": "https://www.cnbc.com/2026/04/27/deepmind-ineffable-intelligence-record-seed-funding-nvidia-google.html",
+        "source_feed": "CNBC"
+      },
+      "careers": {
+        "url": "https://www.ineffable.ai/",
+        "ats": "ashby",
+        "ats_token": "ineffable"
+      },
+      "tier": "warm",
+      "last_checked": "2026-05-18T06:28:39.780311+00:00",
+      "jobs_seen": [
+        "ineffable-general-application"
+      ],
+      "jobs": [
+        {
+          "id": "ineffable-general-application",
+          "title": "Research / Engineering - General Application",
+          "location": "UK / Remote",
+          "url": "https://jobs.ashbyhq.com/ineffable",
+          "posted": "2026-04-27",
+          "department": "Research & Engineering",
+          "content_html": "Ineffable Intelligence is an AI research company on a mission to make first contact with superintelligence. Hiring across research and engineering roles. Founded by Prof. David Silver (formerly Google DeepMind, leading the AlphaGo / AlphaZero teams). Machine learning, deep learning, reinforcement learning, large language models, foundation models. UK-based with global ambitions."
+        }
+      ],
+      "added_at": "2026-05-18T06:25:58.285155+00:00"
+    },
+    "jaaq": {
+      "name": "JAAQ",
+      "slug": "jaaq",
+      "sector": "HealthTech",
+      "geography": "UK",
+      "domain": "jaaq.com",
+      "funding": {
+        "date": "2026-03-15",
+        "round": "Series A",
+        "amount": "€15M",
+        "amount_usd_est": 16000000,
+        "source_title": "British HealthTech JAAQ closes €15 million Series A",
+        "source_url": "https://www.eu-startups.com/2026/03/british-healthtech-jaaq-closes-e15-million-series-a-to-grow-enterprise-partnerships/",
+        "source_feed": "EU-Startups"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "cool",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285164+00:00"
+    },
+    "tucuvi": {
+      "name": "Tucuvi",
+      "slug": "tucuvi",
+      "sector": "HealthTech",
+      "geography": "Spain",
+      "domain": "tucuvi.com",
+      "funding": {
+        "date": "2026-03-20",
+        "round": "Series A",
+        "amount": "€17M",
+        "amount_usd_est": 18000000,
+        "source_title": "Tucuvi raises €17M for voice-AI care management",
+        "source_url": "https://www.galengrowth.com/europe-digital-health-funding-q1-2026-analysis/",
+        "source_feed": "Galen Growth"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285172+00:00"
+    },
+    "jutro-medical": {
+      "name": "Jutro Medical",
+      "slug": "jutro-medical",
+      "sector": "HealthTech",
+      "geography": "Poland",
+      "domain": "jutromedical.com",
+      "funding": {
+        "date": "2026-03-25",
+        "round": "Series A",
+        "amount": "€12M",
+        "amount_usd_est": 13000000,
+        "source_title": "Jutro Medical raises €12M for AI-enabled primary care",
+        "source_url": "https://www.galengrowth.com/europe-digital-health-funding-q1-2026-analysis/",
+        "source_feed": "Galen Growth"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285182+00:00"
+    },
+    "wonderful": {
+      "name": "Wonderful",
+      "slug": "wonderful",
+      "sector": "AI/GenAI",
+      "geography": "Netherlands",
+      "domain": "wonderful.ai",
+      "funding": {
+        "date": "2026-03-12",
+        "round": "Series B",
+        "amount": "€129.8M",
+        "amount_usd_est": 140000000,
+        "source_title": "Amsterdam-based enterprise AI agent platform Wonderful raises €129.8M Series B",
+        "source_url": "https://www.eu-startups.com/2026/03/amsterdam-based-enterprise-ai-agent-platform-wonderful-raises-e129-8-million-series-b-at-e1-7-billion-valuation/",
+        "source_feed": "EU-Startups"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "cool",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285190+00:00"
+    },
+    "lovable": {
+      "name": "Lovable",
+      "slug": "lovable",
+      "sector": "Developer Tools",
+      "geography": "Sweden",
+      "domain": "lovable.dev",
+      "funding": {
+        "date": "2025-12-15",
+        "round": "Series B",
+        "amount": "€281M",
+        "amount_usd_est": 300000000,
+        "source_title": "Vibe-coding platform Lovable raises €281M Series B",
+        "source_url": "https://www.eu-startups.com/2025/12/vibe-coding-platform-lovable-raises-e281-million-series-b-to-scale-its-ai-native-software-platform-globally/",
+        "source_feed": "EU-Startups"
+      },
+      "careers": {
+        "url": "https://lovable.dev/careers",
+        "ats": "ashby",
+        "ats_token": "lovable"
+      },
+      "tier": "archive",
+      "last_checked": "2026-05-18T06:28:39.490661+00:00",
+      "jobs_seen": [
+        "lovable-swe-infra-920b40",
+        "lovable-ai-engineer-linkedin"
+      ],
+      "jobs": [
+        {
+          "id": "lovable-swe-infra-920b40",
+          "title": "Software Engineer - Infrastructure",
+          "location": "Stockholm",
+          "url": "https://lovable.dev/careers/software-engineer-infrastructure-920b40",
+          "posted": "2026-04-10",
+          "department": "Engineering",
+          "content_html": "Software Engineer Infrastructure at Lovable, the AI-native software creation platform. Build and evolve the core software behind AI software engineering. Design, ship, and own critical services and systems. Python, distributed systems, cloud infrastructure, AWS or GCP, Kubernetes, large-scale systems. AI/ML platform experience a plus. On-site Stockholm or willing to relocate."
+        },
+        {
+          "id": "lovable-ai-engineer-linkedin",
+          "title": "AI Engineer",
+          "location": "Stockholm",
+          "url": "https://se.linkedin.com/jobs/view/ai-engineer-at-lovable-4265886403",
+          "posted": "2026-04-15",
+          "department": "Engineering",
+          "content_html": "AI Engineer at Lovable. Work on AI-native software creation platform. Python, large language models, LLM integration, generative AI, OpenAI API, retrieval augmented generation, RAG, machine learning. Build agentic systems and code-generation models."
+        }
+      ],
+      "added_at": "2026-05-18T06:25:58.285199+00:00"
+    },
+    "kohort": {
+      "name": "Kohort",
+      "slug": "kohort",
+      "sector": "AI/GenAI",
+      "geography": "UK",
+      "domain": "kohort.com",
+      "funding": {
+        "date": "2026-05-05",
+        "round": "Series A",
+        "amount": "€5.9M",
+        "amount_usd_est": 6300000,
+        "source_title": "London's Kohort raises €6M Series A for AI user acquisition agents",
+        "source_url": "https://www.eu-startups.com/2026/05/londons-kohort-raises-e6-million-series-a-to-build-ai-user-acquisition-agents-for-mobile-game-studios/",
+        "source_feed": "EU-Startups"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "hot",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285208+00:00"
+    },
+    "pillar": {
+      "name": "Pillar",
+      "slug": "pillar",
+      "sector": "AI/GenAI",
+      "geography": "Europe",
+      "domain": "pillar.com",
+      "funding": {
+        "date": "2026-05-12",
+        "round": "Seed/Series A",
+        "amount": "€12M",
+        "amount_usd_est": 13000000,
+        "source_title": "Pillar secures €12M to build an AI-powered operating system for construction",
+        "source_url": "https://tech.eu/2026/05/12/pillar-secures-eur12m-to-build-an-ai-powered-operating-system-for-construction/",
+        "source_feed": "Tech.eu"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "hot",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285216+00:00"
+    },
+    "smart-robotics": {
+      "name": "Smart Robotics",
+      "slug": "smart-robotics",
+      "sector": "AI/GenAI",
+      "geography": "Netherlands",
+      "domain": "smart-robotics.ai",
+      "funding": {
+        "date": "2026-04-21",
+        "round": "Series A",
+        "amount": "€10M",
+        "amount_usd_est": 11000000,
+        "source_title": "Smart Robotics secures €10M Series A to expand AI robotic picking in Europe",
+        "source_url": "https://tech.eu/2026/04/21/smart-robotics-secures-eur10m-series-a-to-expand-ai-robotic-picking-in-europe/",
+        "source_feed": "Tech.eu"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285226+00:00"
+    },
+    "sereact": {
+      "name": "Sereact",
+      "slug": "sereact",
+      "sector": "AI/GenAI",
+      "geography": "Germany",
+      "domain": "sereact.ai",
+      "funding": {
+        "date": "2026-04-10",
+        "round": "Series B",
+        "amount": "$110M",
+        "amount_usd_est": 110000000,
+        "source_title": "Sereact closes $110M Series B for vision-language-action robotics models",
+        "source_url": "https://tech.eu/2026/05/11/april-2026s-top-10-european-tech-deals-you-need-to-know-about/",
+        "source_feed": "Tech.eu"
+      },
+      "careers": {
+        "url": "https://sereact.ai/careers",
+        "ats": "ashby",
+        "ats_token": "sereact"
+      },
+      "tier": "warm",
+      "last_checked": "2026-05-18T06:28:39.641354+00:00",
+      "jobs_seen": [
+        "sereact-middleware-engineer-3f22531a",
+        "sereact-robotics-engineer-6eb7ab74"
+      ],
+      "jobs": [
+        {
+          "id": "sereact-robotics-engineer-6eb7ab74",
+          "title": "Robotics Engineer",
+          "location": "Stuttgart, Germany",
+          "url": "https://jobs.ashbyhq.com/sereact/6eb7ab74-d9d8-4145-93c8-08765a791175",
+          "posted": "2026-04-12",
+          "department": "Engineering",
+          "content_html": "Robotics Engineer to develop, implement, and refine innovative solutions for mobile manipulators and automation systems. Python and C++, familiarity with robotic manipulators, vision systems, and motion control systems. Solid experience with ROS 2, Gazebo, and simulation environments. Deep learning, computer vision, vision-language-action models. Embodied AI."
+        },
+        {
+          "id": "sereact-middleware-engineer-3f22531a",
+          "title": "Robotics Middleware Engineer (m/f/d)",
+          "location": "Stuttgart, Germany",
+          "url": "https://jobs.ashbyhq.com/sereact/3f22531a-c293-4435-b4e5-0462e4c0760b",
+          "posted": "2026-04-12",
+          "department": "Engineering",
+          "content_html": "Robotics Middleware Engineer — design middleware layer for autonomous robot systems. C++, Python, ROS 2, real-time systems, embedded software. Embodied AI, vision-language-action."
+        }
+      ],
+      "added_at": "2026-05-18T06:25:58.285243+00:00"
+    },
+    "xoople": {
+      "name": "Xoople",
+      "slug": "xoople",
+      "sector": "Infrastructure",
+      "geography": "Europe",
+      "domain": "xoople.com",
+      "funding": {
+        "date": "2026-04-15",
+        "round": "Series B",
+        "amount": "$130M",
+        "amount_usd_est": 130000000,
+        "source_title": "Xoople raises $130M Series B for real-time geospatial data",
+        "source_url": "https://tech.eu/2026/05/11/april-2026s-top-10-european-tech-deals-you-need-to-know-about/",
+        "source_feed": "Tech.eu"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285253+00:00"
+    },
+    "verda": {
+      "name": "Verda",
+      "slug": "verda",
+      "sector": "Infrastructure",
+      "geography": "Norway",
+      "domain": "verda.eu",
+      "funding": {
+        "date": "2026-04-12",
+        "round": "Growth",
+        "amount": "$117M",
+        "amount_usd_est": 117000000,
+        "source_title": "Verda raises $117M to scale AI cloud infrastructure on Nordic clean power",
+        "source_url": "https://tech.eu/2026/05/11/april-2026s-top-10-european-tech-deals-you-need-to-know-about/",
+        "source_feed": "Tech.eu"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285261+00:00"
+    },
+    "cleo-labs": {
+      "name": "Cleo Labs",
+      "slug": "cleo-labs",
+      "sector": "AI/GenAI",
+      "geography": "Europe",
+      "domain": "cleo-labs.com",
+      "funding": {
+        "date": "2026-04-29",
+        "round": "Seed",
+        "amount": "€1.5M",
+        "amount_usd_est": 1600000,
+        "source_title": "Cleo Labs secures €1.5M to scale AI-driven product compliance globally",
+        "source_url": "https://tech.eu/2026/04/29/cleo-labs-secures-eur15m-to-scale-ai-driven-product-compliance-globally/",
+        "source_feed": "Tech.eu"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "warm",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285270+00:00"
+    },
+    "ami-labs": {
+      "name": "AMI Labs",
+      "slug": "ami-labs",
+      "sector": "AI/GenAI",
+      "geography": "France",
+      "domain": "ami.labs",
+      "funding": {
+        "date": "2026-03-10",
+        "round": "Seed",
+        "amount": "$1B",
+        "amount_usd_est": 1000000000,
+        "source_title": "Yann LeCun's Paris-based AI world model startup raises $1B+",
+        "source_url": "https://tech.eu/2026/03/10/yann-lecun-s-paris-based-ai-world-model-startup-raises-more-than-1bn/",
+        "source_feed": "Tech.eu"
+      },
+      "careers": {
+        "url": "https://amilabs.xyz",
+        "ats": "ashby",
+        "ats_token": "ami"
+      },
+      "tier": "cool",
+      "last_checked": "2026-05-18T06:28:39.301428+00:00",
+      "jobs_seen": [
+        "ami-general-application-34d3053f",
+        "ami-scientist-9b1f8110",
+        "ami-engineer-d8d6e7a5"
+      ],
+      "jobs": [
+        {
+          "id": "ami-engineer-d8d6e7a5",
+          "title": "AMI Engineer",
+          "location": "Paris, New York, Montreal, Singapore",
+          "url": "https://jobs.ashbyhq.com/ami/d8d6e7a5-d048-4381-b494-88acef00b237",
+          "posted": "2026-03-15",
+          "department": "Engineering",
+          "content_html": "AMI is building a new breed of AI systems that understand the real world, have persistent memory, can reason and plan. Engineers build the training infrastructure for world models, JEPA-based architectures, large-scale distributed training. Python, PyTorch, machine learning, deep learning, computer vision, reinforcement learning. Research engineering position. Open to junior and senior engineers."
+        },
+        {
+          "id": "ami-scientist-9b1f8110",
+          "title": "AMI Scientist",
+          "location": "Paris, New York, Montreal, Singapore",
+          "url": "https://jobs.ashbyhq.com/ami/9b1f8110-0e7b-47bf-962e-16062fd2cc4f",
+          "posted": "2026-03-15",
+          "department": "Research",
+          "content_html": "AMI Scientist — research role on world model architectures, foundation models for physical reality understanding. Machine learning research, deep learning, computer vision, JEPA, self-supervised learning. PhD or equivalent research experience preferred."
+        },
+        {
+          "id": "ami-general-application-34d3053f",
+          "title": "General Application",
+          "location": "Paris, New York, Montreal, Singapore",
+          "url": "https://jobs.ashbyhq.com/ami/34d3053f-381f-4350-9c9b-172e5d6a6b70",
+          "posted": "2026-03-15",
+          "department": "General",
+          "content_html": "General application form for AMI Labs — open to all roles. Machine learning, AI engineering, research, infrastructure, product."
+        }
+      ],
+      "added_at": "2026-05-18T06:25:58.285279+00:00"
+    },
+    "vitestro": {
+      "name": "Vitestro",
+      "slug": "vitestro",
+      "sector": "HealthTech",
+      "geography": "Netherlands",
+      "domain": "vitestro.com",
+      "funding": {
+        "date": "2026-02-15",
+        "round": "Series B1",
+        "amount": "$70M",
+        "amount_usd_est": 70000000,
+        "source_title": "Vitestro raises $70M Series B1 for autonomous blood drawing device",
+        "source_url": "https://www.galengrowth.com/europe-digital-health-funding-q1-2026-analysis/",
+        "source_feed": "Galen Growth"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "archive",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285287+00:00"
+    },
+    "biorce": {
+      "name": "Biorce",
+      "slug": "biorce",
+      "sector": "HealthTech",
+      "geography": "Europe",
+      "domain": "biorce.com",
+      "funding": {
+        "date": "2026-02-20",
+        "round": "Series A",
+        "amount": "$52M",
+        "amount_usd_est": 52000000,
+        "source_title": "Biorce raises $52M Series A",
+        "source_url": "https://www.galengrowth.com/europe-digital-health-funding-q1-2026-analysis/",
+        "source_feed": "Galen Growth"
+      },
+      "careers": {
+        "url": null,
+        "ats": null,
+        "ats_token": null
+      },
+      "tier": "cool",
+      "last_checked": null,
+      "jobs_seen": [],
+      "jobs": [],
+      "added_at": "2026-05-18T06:25:58.285299+00:00"
+    },
+    "mistral-ai": {
+      "name": "Mistral AI",
+      "slug": "mistral-ai",
+      "sector": "AI/GenAI",
+      "geography": "France",
+      "domain": "mistral.ai",
+      "funding": {
+        "date": "2026-03-30",
+        "round": "Debt",
+        "amount": "$830M",
+        "amount_usd_est": 830000000,
+        "source_title": "Mistral secures first debt raise of $830M to power data centre",
+        "source_url": "https://tech.eu/2026/03/30/mistral-and-accenture-strike-deal-to-help-businesses-deploy-ai/",
+        "source_feed": "Tech.eu"
+      },
+      "careers": {
+        "url": "https://mistral.ai/careers",
+        "ats": "lever",
+        "ats_token": "mistral"
+      },
+      "tier": "warm",
+      "last_checked": "2026-05-18T06:28:39.161673+00:00",
+      "jobs_seen": [
+        "mistral-ai-scientist-675b7f06",
+        "mistral-research-engineer-ml-07447e1d",
+        "mistral-applied-ai-intern-881941e1",
+        "mistral-applied-ai-fdml-77f6fd1b",
+        "mistral-ml-engineer-oss-ef4c26fc"
+      ],
+      "jobs": [
+        {
+          "id": "mistral-research-engineer-ml-07447e1d",
+          "title": "Research Engineer, Machine Learning",
+          "location": "Paris, London, Zurich, Warsaw",
+          "url": "https://jobs.lever.co/mistral/07447e1d-7900-46d4-b61b-186f2f76847f",
+          "posted": "2026-04-15",
+          "department": "Research",
+          "content_html": "As a Research Engineer, ML track, you'll build and optimise the large-scale learning systems that power our open-weight models. You'll work on the training infrastructure, distributed training, model parallelism, and PyTorch internals. Requirements: Python, deep learning frameworks (PyTorch), distributed systems, ML research experience. Strong background in machine learning, NLP, large language models, training optimization."
+        },
+        {
+          "id": "mistral-ai-scientist-675b7f06",
+          "title": "AI Scientist",
+          "location": "Paris, London - Onsite or Hybrid or Remote",
+          "url": "https://jobs.lever.co/mistral/675b7f06-a76b-4144-af0c-4dd3282ef489",
+          "posted": "2026-04-10",
+          "department": "Research",
+          "content_html": "AI Scientist working on foundation models, machine learning research, large language models, transformer architectures, NLP, deep learning. PyTorch, distributed training, model evaluation. Open to research-track candidates."
+        },
+        {
+          "id": "mistral-ml-engineer-oss-ef4c26fc",
+          "title": "Machine Learning Engineer, Open-Source Software",
+          "location": "Paris, London",
+          "url": "https://jobs.lever.co/mistral/ef4c26fc-3fdb-4dd2-a64e-95264ee769dd",
+          "posted": "2026-04-20",
+          "department": "Engineering",
+          "content_html": "Machine Learning Engineer focused on open-sourcing state-of-the-art models. Maintain and improve publicly available libraries. Python, PyTorch, machine learning, deep learning, NLP, transformers, large language models. Open-source contribution experience."
+        },
+        {
+          "id": "mistral-applied-ai-fdml-77f6fd1b",
+          "title": "Applied AI, Forward Deployed Machine Learning Engineer",
+          "location": "EMEA",
+          "url": "https://jobs.lever.co/mistral/77f6fd1b-65cf-45d8-9b68-594c62732f62",
+          "posted": "2026-04-22",
+          "department": "Applied AI",
+          "content_html": "Forward Deployed Machine Learning Engineer — Applied AI team helps customers adopt Mistral's products. Customer-facing technical role. Python, machine learning, generative AI, LLM, large language model integration, API integration, fine-tuning, prompt engineering. Available in Paris, London, Luxembourg, Marseille, Amsterdam, Munich, Lausanne."
+        },
+        {
+          "id": "mistral-applied-ai-intern-881941e1",
+          "title": "Applied AI, Forward Deployed Machine Learning Engineer (Internship)",
+          "location": "Paris",
+          "url": "https://jobs.lever.co/mistral/881941e1-2741-48e2-8767-12866965fac5",
+          "posted": "2026-04-22",
+          "department": "Applied AI",
+          "content_html": "Internship — Applied AI / Forward Deployed Machine Learning Engineer. Customer-facing technical role with Mistral's applied AI team. Python, machine learning, LLM integration, API integration. For students or early-career engineers."
+        }
+      ],
+      "added_at": "2026-05-18T06:25:58.285308+00:00"
+    }
+  },
+  "meta": {
+    "schema_version": "1.0",
+    "created_at": "2026-05-18",
+    "last_funding_scrape": "2026-05-18T06:25:58.285311+00:00",
+    "total_companies": 23,
+    "tier_definitions": {
+      "hot": "0-14 days since funding, re-check every 3 days",
+      "warm": "15-60 days since funding, re-check every 7 days",
+      "cool": "61-90 days since funding, re-check every 14 days",
+      "archive": "over 90 days, no longer checked"
+    },
+    "last_updated": "2026-05-18T07:39:53.237391+00:00"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "candidate": {
+    "name": "Vutukuri Sai Ganesh",
+    "email": "vsaiganesh911@gmail.com",
+    "phone": "+353 894334937",
+    "location": "Dublin, Ireland",
+    "linkedin": "linkedin.com/in/saiganeshvutukuri"
+  },
+  "education": [
+    {
+      "degree": "MSc Computing - Artificial Intelligence",
+      "institution": "Dublin City University",
+      "location": "Dublin, Ireland",
+      "grade": "2:1 (60%)",
+      "graduated": "2025"
+    },
+    {
+      "degree": "B.E Computer Science Engineering",
+      "institution": "Dayananda Sagar Academy of Technology and Management",
+      "location": "Bangalore, India",
+      "grade": "6.59 GPA"
+    }
+  ],
+  "experience_years": 2,
+  "seniority": {
+    "target": ["junior", "entry-level", "associate", "graduate", "early-career"],
+    "acceptable": ["mid-level", "ii", "2", "engineer", "intermediate"],
+    "reject": ["senior", "staff", "principal", "lead", "director", "vp", "head of", "manager", "architect", "founding engineer", "chief"]
+  },
+  "role_families": {
+    "primary": [
+      "ml engineer",
+      "machine learning engineer",
+      "ai engineer",
+      "applied ai",
+      "applied ml",
+      "applied scientist",
+      "genai engineer",
+      "generative ai engineer",
+      "llm engineer",
+      "ai/ml engineer",
+      "ml ops",
+      "mlops engineer"
+    ],
+    "secondary": [
+      "data scientist",
+      "data analyst",
+      "ai researcher",
+      "research engineer",
+      "nlp engineer",
+      "computer vision engineer",
+      "deep learning engineer",
+      "ai product engineer",
+      "ai developer",
+      "ml developer"
+    ],
+    "tertiary": [
+      "software engineer",
+      "backend engineer",
+      "python engineer",
+      "ai solutions engineer",
+      "ai integration engineer",
+      "automation engineer",
+      "qa automation",
+      "test engineer",
+      "sdet"
+    ]
+  },
+  "skills": {
+    "core": [
+      "python", "sql", "pandas", "numpy", "scikit-learn",
+      "machine learning", "deep learning", "ml", "dl",
+      "tensorflow", "pytorch",
+      "nlp", "natural language processing",
+      "computer vision", "cv",
+      "genai", "generative ai", "llm", "large language model",
+      "openai", "gemini", "explainable ai", "xai"
+    ],
+    "secondary": [
+      "streamlit", "fastapi", "flask", "git", "api integration",
+      "matplotlib", "tableau", "power bi", "data preprocessing",
+      "statistical analysis", "predictive modeling", "feature engineering",
+      "model deployment", "real-time analytics", "rag", "retrieval augmented generation",
+      "vector database", "embedding", "transformer", "bert",
+      "huggingface", "langchain", "llamaindex"
+    ],
+    "learning_or_basic": [
+      "azure", "aws", "gcp", "docker", "kubernetes", "mlflow",
+      "spark", "kafka", "airflow", "snowflake", "databricks"
+    ],
+    "supporting": [
+      "selenium", "postman", "jira", "functional testing",
+      "regression testing", "automation testing", "test framework",
+      "php", "mysql", "html", "css", "javascript", "bootstrap"
+    ]
+  },
+  "domain_interests": [
+    "healthtech", "digital health", "clinical ai", "medical ai",
+    "developer tools", "infrastructure", "saas", "b2b software",
+    "fintech", "compliance", "risk management", "automation"
+  ],
+  "work_authorization": {
+    "ireland": "authorized",
+    "eu": "remote_authorized",
+    "uk": "needs_sponsorship_ok",
+    "us": "not_targeted",
+    "notes": "Stamp 1G post-graduation visa in Ireland; open to UK Skilled Worker sponsorship; remote EU welcome."
+  },
+  "geography": {
+    "target_countries": ["Ireland", "United Kingdom", "Germany", "Netherlands", "France", "Spain", "Portugal", "Sweden", "Denmark", "Finland", "Norway", "Switzerland", "Belgium", "Austria", "Poland", "Czech Republic", "Italy"],
+    "preferred_cities": ["Dublin", "London", "Berlin", "Amsterdam", "Paris", "Barcelona", "Madrid", "Lisbon"],
+    "remote": "preferred",
+    "relocation": "open"
+  },
+  "scoring_weights": {
+    "role_match": 35,
+    "seniority_match": 20,
+    "skill_overlap": 25,
+    "location_match": 15,
+    "company_freshness": 5
+  },
+  "scoring_thresholds": {
+    "min_total_score": 50,
+    "max_leads_per_day": 10
+  },
+  "exclude_keywords_in_title": [
+    "senior", "staff", "principal", "lead engineer", "tech lead",
+    "head of", "director", "vp", "chief", "founding",
+    "manager", "architect", "10+ years", "8+ years", "7+ years"
+  ],
+  "version": "1.0",
+  "created_at": "2026-05-18"
+}

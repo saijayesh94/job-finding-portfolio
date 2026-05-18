@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f5f6fa;
+  color: #1a1a2e;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.ant-layout {
+  min-height: 100vh;
+}
+
+.score-progress .ant-progress-bg {
+  transition: width 0.5s ease;
+}
+
+.terminal-log {
+  background: #0d1117;
+  color: #58a6ff;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  padding: 16px;
+  border-radius: 8px;
+  max-height: 500px;
+  overflow-y: auto;
+  line-height: 1.7;
+}
+
+.terminal-log .log-warn { color: #e3b341; }
+.terminal-log .log-error { color: #f85149; }
+.terminal-log .log-ok { color: #3fb950; }

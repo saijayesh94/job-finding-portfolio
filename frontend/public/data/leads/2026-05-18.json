@@ -1,0 +1,356 @@
+{
+  "date": "2026-05-18",
+  "total_scored": 13,
+  "qualified": 6,
+  "leads": [
+    {
+      "id": "mistral-ml-engineer-oss-ef4c26fc",
+      "title": "Machine Learning Engineer, Open-Source Software",
+      "location": "Paris, London",
+      "url": "https://jobs.lever.co/mistral/ef4c26fc-3fdb-4dd2-a64e-95264ee769dd",
+      "posted": "2026-04-20",
+      "department": "Engineering",
+      "content_html": "Machine Learning Engineer focused on open-sourcing state-of-the-art models. Maintain and improve publicly available libraries. Python, PyTorch, machine learning, deep learning, NLP, transformers, large language models. Open-source contribution experience.",
+      "score": 89,
+      "breakdown": {
+        "role": {
+          "score": 35,
+          "matched": "machine learning engineer"
+        },
+        "seniority": {
+          "score": 14,
+          "rejected_keyword": null
+        },
+        "skills": {
+          "score": 22,
+          "core_hits": [
+            "python",
+            "machine learning",
+            "deep learning",
+            "pytorch",
+            "nlp",
+            "large language model"
+          ],
+          "secondary_hits": [
+            "transformer"
+          ]
+        },
+        "location": {
+          "score": 15,
+          "reason": "preferred_city",
+          "raw": "paris, london"
+        },
+        "freshness": {
+          "score": 3,
+          "days_since_funding": 49
+        }
+      },
+      "company": {
+        "name": "Mistral AI",
+        "slug": "mistral-ai",
+        "sector": "AI/GenAI",
+        "geography": "France",
+        "funding": {
+          "date": "2026-03-30",
+          "round": "Debt",
+          "amount": "$830M",
+          "amount_usd_est": 830000000,
+          "source_title": "Mistral secures first debt raise of $830M to power data centre",
+          "source_url": "https://tech.eu/2026/03/30/mistral-and-accenture-strike-deal-to-help-businesses-deploy-ai/",
+          "source_feed": "Tech.eu"
+        },
+        "tier": "warm"
+      }
+    },
+    {
+      "id": "mistral-research-engineer-ml-07447e1d",
+      "title": "Research Engineer, Machine Learning",
+      "location": "Paris, London, Zurich, Warsaw",
+      "url": "https://jobs.lever.co/mistral/07447e1d-7900-46d4-b61b-186f2f76847f",
+      "posted": "2026-04-15",
+      "department": "Research",
+      "content_html": "As a Research Engineer, ML track, you'll build and optimise the large-scale learning systems that power our open-weight models. You'll work on the training infrastructure, distributed training, model parallelism, and PyTorch internals. Requirements: Python, deep learning frameworks (PyTorch), distributed systems, ML research experience. Strong background in machine learning, NLP, large language models, training optimization.",
+      "score": 79,
+      "breakdown": {
+        "role": {
+          "score": 24,
+          "matched": "research engineer"
+        },
+        "seniority": {
+          "score": 14,
+          "rejected_keyword": null
+        },
+        "skills": {
+          "score": 23,
+          "core_hits": [
+            "python",
+            "machine learning",
+            "deep learning",
+            "ml",
+            "pytorch",
+            "nlp",
+            "large language model"
+          ],
+          "secondary_hits": []
+        },
+        "location": {
+          "score": 15,
+          "reason": "preferred_city",
+          "raw": "paris, london, zurich, warsaw"
+        },
+        "freshness": {
+          "score": 3,
+          "days_since_funding": 49
+        }
+      },
+      "company": {
+        "name": "Mistral AI",
+        "slug": "mistral-ai",
+        "sector": "AI/GenAI",
+        "geography": "France",
+        "funding": {
+          "date": "2026-03-30",
+          "round": "Debt",
+          "amount": "$830M",
+          "amount_usd_est": 830000000,
+          "source_title": "Mistral secures first debt raise of $830M to power data centre",
+          "source_url": "https://tech.eu/2026/03/30/mistral-and-accenture-strike-deal-to-help-businesses-deploy-ai/",
+          "source_feed": "Tech.eu"
+        },
+        "tier": "warm"
+      }
+    },
+    {
+      "id": "mistral-applied-ai-fdml-77f6fd1b",
+      "title": "Applied AI, Forward Deployed Machine Learning Engineer",
+      "location": "EMEA",
+      "url": "https://jobs.lever.co/mistral/77f6fd1b-65cf-45d8-9b68-594c62732f62",
+      "posted": "2026-04-22",
+      "department": "Applied AI",
+      "content_html": "Forward Deployed Machine Learning Engineer — Applied AI team helps customers adopt Mistral's products. Customer-facing technical role. Python, machine learning, generative AI, LLM, large language model integration, API integration, fine-tuning, prompt engineering. Available in Paris, London, Luxembourg, Marseille, Amsterdam, Munich, Lausanne.",
+      "score": 79,
+      "breakdown": {
+        "role": {
+          "score": 35,
+          "matched": "machine learning engineer"
+        },
+        "seniority": {
+          "score": 14,
+          "rejected_keyword": null
+        },
+        "skills": {
+          "score": 18,
+          "core_hits": [
+            "python",
+            "machine learning",
+            "generative ai",
+            "llm",
+            "large language model"
+          ],
+          "secondary_hits": [
+            "api integration"
+          ]
+        },
+        "location": {
+          "score": 9,
+          "reason": "europe",
+          "raw": "emea"
+        },
+        "freshness": {
+          "score": 3,
+          "days_since_funding": 49
+        }
+      },
+      "company": {
+        "name": "Mistral AI",
+        "slug": "mistral-ai",
+        "sector": "AI/GenAI",
+        "geography": "France",
+        "funding": {
+          "date": "2026-03-30",
+          "round": "Debt",
+          "amount": "$830M",
+          "amount_usd_est": 830000000,
+          "source_title": "Mistral secures first debt raise of $830M to power data centre",
+          "source_url": "https://tech.eu/2026/03/30/mistral-and-accenture-strike-deal-to-help-businesses-deploy-ai/",
+          "source_feed": "Tech.eu"
+        },
+        "tier": "warm"
+      }
+    },
+    {
+      "id": "mistral-applied-ai-intern-881941e1",
+      "title": "Applied AI, Forward Deployed Machine Learning Engineer (Internship)",
+      "location": "Paris",
+      "url": "https://jobs.lever.co/mistral/881941e1-2741-48e2-8767-12866965fac5",
+      "posted": "2026-04-22",
+      "department": "Applied AI",
+      "content_html": "Internship — Applied AI / Forward Deployed Machine Learning Engineer. Customer-facing technical role with Mistral's applied AI team. Python, machine learning, LLM integration, API integration. For students or early-career engineers.",
+      "score": 79,
+      "breakdown": {
+        "role": {
+          "score": 35,
+          "matched": "machine learning engineer"
+        },
+        "seniority": {
+          "score": 14,
+          "rejected_keyword": null
+        },
+        "skills": {
+          "score": 12,
+          "core_hits": [
+            "python",
+            "machine learning",
+            "llm"
+          ],
+          "secondary_hits": [
+            "api integration"
+          ]
+        },
+        "location": {
+          "score": 15,
+          "reason": "preferred_city",
+          "raw": "paris"
+        },
+        "freshness": {
+          "score": 3,
+          "days_since_funding": 49
+        }
+      },
+      "company": {
+        "name": "Mistral AI",
+        "slug": "mistral-ai",
+        "sector": "AI/GenAI",
+        "geography": "France",
+        "funding": {
+          "date": "2026-03-30",
+          "round": "Debt",
+          "amount": "$830M",
+          "amount_usd_est": 830000000,
+          "source_title": "Mistral secures first debt raise of $830M to power data centre",
+          "source_url": "https://tech.eu/2026/03/30/mistral-and-accenture-strike-deal-to-help-businesses-deploy-ai/",
+          "source_feed": "Tech.eu"
+        },
+        "tier": "warm"
+      }
+    },
+    {
+      "id": "lovable-ai-engineer-linkedin",
+      "title": "AI Engineer",
+      "location": "Stockholm",
+      "url": "https://se.linkedin.com/jobs/view/ai-engineer-at-lovable-4265886403",
+      "posted": "2026-04-15",
+      "department": "Engineering",
+      "content_html": "AI Engineer at Lovable. Work on AI-native software creation platform. Python, large language models, LLM integration, generative AI, OpenAI API, retrieval augmented generation, RAG, machine learning. Build agentic systems and code-generation models.",
+      "score": 76,
+      "breakdown": {
+        "role": {
+          "score": 35,
+          "matched": "ai engineer"
+        },
+        "seniority": {
+          "score": 14,
+          "rejected_keyword": null
+        },
+        "skills": {
+          "score": 23,
+          "core_hits": [
+            "python",
+            "machine learning",
+            "generative ai",
+            "llm",
+            "large language model",
+            "openai"
+          ],
+          "secondary_hits": [
+            "rag",
+            "retrieval augmented generation"
+          ]
+        },
+        "location": {
+          "score": 4,
+          "reason": "unclear",
+          "raw": "stockholm"
+        },
+        "freshness": {
+          "score": 0,
+          "days_since_funding": 154
+        }
+      },
+      "company": {
+        "name": "Lovable",
+        "slug": "lovable",
+        "sector": "Developer Tools",
+        "geography": "Sweden",
+        "funding": {
+          "date": "2025-12-15",
+          "round": "Series B",
+          "amount": "€281M",
+          "amount_usd_est": 300000000,
+          "source_title": "Vibe-coding platform Lovable raises €281M Series B",
+          "source_url": "https://www.eu-startups.com/2025/12/vibe-coding-platform-lovable-raises-e281-million-series-b-to-scale-its-ai-native-software-platform-globally/",
+          "source_feed": "EU-Startups"
+        },
+        "tier": "archive"
+      }
+    },
+    {
+      "id": "mistral-ai-scientist-675b7f06",
+      "title": "AI Scientist",
+      "location": "Paris, London - Onsite or Hybrid or Remote",
+      "url": "https://jobs.lever.co/mistral/675b7f06-a76b-4144-af0c-4dd3282ef489",
+      "posted": "2026-04-10",
+      "department": "Research",
+      "content_html": "AI Scientist working on foundation models, machine learning research, large language models, transformer architectures, NLP, deep learning. PyTorch, distributed training, model evaluation. Open to research-track candidates.",
+      "score": 50,
+      "breakdown": {
+        "role": {
+          "score": 0,
+          "matched": null
+        },
+        "seniority": {
+          "score": 14,
+          "rejected_keyword": null
+        },
+        "skills": {
+          "score": 18,
+          "core_hits": [
+            "machine learning",
+            "deep learning",
+            "pytorch",
+            "nlp",
+            "large language model"
+          ],
+          "secondary_hits": [
+            "transformer"
+          ]
+        },
+        "location": {
+          "score": 15,
+          "reason": "preferred_city",
+          "raw": "paris, london - onsite or hybrid or remote"
+        },
+        "freshness": {
+          "score": 3,
+          "days_since_funding": 49
+        }
+      },
+      "company": {
+        "name": "Mistral AI",
+        "slug": "mistral-ai",
+        "sector": "AI/GenAI",
+        "geography": "France",
+        "funding": {
+          "date": "2026-03-30",
+          "round": "Debt",
+          "amount": "$830M",
+          "amount_usd_est": 830000000,
+          "source_title": "Mistral secures first debt raise of $830M to power data centre",
+          "source_url": "https://tech.eu/2026/03/30/mistral-and-accenture-strike-deal-to-help-businesses-deploy-ai/",
+          "source_feed": "Tech.eu"
+        },
+        "tier": "warm"
+      }
+    }
+  ]
+}
