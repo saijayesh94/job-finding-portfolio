@@ -1,5 +1,7 @@
 {
   "lines": [
+    "[2026-05-19 07:43:25] Ingest funding: +3 new, 0 updated (total 26)",
+    "[2026-05-19 07:43:32] Score-write: 6 qualified / 13 total -> /sessions/keen-magical-archimedes/mnt/ganesh/job-pipeline/job-leads/2026-05-19",
     "[2026-05-18 06:20:06] Discover: scanning 7 feeds, cutoff=2026-03-19",
     "[2026-05-18 06:20:06]   fetching TechCrunch Venture",
     "[2026-05-18 06:20:06]   ! http_get failed for https://techcrunch.com/category/venture/feed/: <urlopen error Tunnel connection failed: 403 Forbidden>",
@@ -27,8 +29,7 @@
     "[2026-05-18 13:10:24] Ingest jobs for Mistral AI: accepted=0 (+0 new), rejected_unverified=1, rejected_closed=0, open_total=5",
     "[2026-05-18 13:12:31] Export: 6 leads -> 2026-05-18.json | 25 log lines",
     "[2026-05-18 13:13:11] Export: 6 leads -> 2026-05-18.json | 25 log lines",
-    "[2026-05-18 13:13:33] Export: 6 leads -> 2026-05-18.json | 26 log lines",
-    "[2026-05-18 13:13:41] Export: 6 leads -> 2026-05-18.json | 27 log lines"
+    "[2026-05-18 13:13:33] Export: 6 leads -> 2026-05-18.json | 26 log lines"
   ],
-  "last_updated": "2026-05-18T13:16:31.804617+00:00"
+  "last_updated": "2026-05-19T07:43:47.116590+00:00"
 }

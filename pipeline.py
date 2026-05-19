@@ -432,6 +432,14 @@ def cmd_ingest_funding(args) -> None:
 
 
 def cmd_ingest_jobs(args) -> None:
+    """Ingest only jobs that have been verified live (verified=true).
+
+    Each job in the payload MUST include:
+      - "verified": true            (apply URL was reached and role is still open)
+      - "verified_at": ISO timestamp (when the check happened)
+    Jobs missing either field are rejected with a count summary, so we never
+    insert dead apply links into companies.json.
+    """
     data = load_companies()
     if args.slug not in data.get("companies", {}):
         print(f"Unknown slug: {args.slug}")
@@ -442,10 +450,25 @@ def cmd_ingest_jobs(args) -> None:
     existing = {j.get("id"): j for j in c.get("jobs") or []}
     seen_ids = set(c.get("jobs_seen") or [])
     fresh = 0
+    accepted = 0
+    rejected_unverified = 0
+    rejected_closed = 0
     for j in jobs:
+        # Hard requirement: must be explicitly verified live
+        if j.get("verified") is not True:
+            rejected_unverified += 1
+            continue
+        if not j.get("verified_at"):
+            rejected_unverified += 1
+            continue
+        # Optional explicit closed flag from the verifier
+        if j.get("closed") is True or (j.get("status") or "").lower() in {"closed", "filled", "expired", "removed"}:
+            rejected_closed += 1
+            continue
         jid = j.get("id") or slugify((j.get("title") or "") + (j.get("url") or ""))
         j["id"] = jid
         existing[jid] = j
+        accepted += 1
         if jid not in seen_ids:
             fresh += 1
             seen_ids.add(jid)
@@ -457,7 +480,7 @@ def cmd_ingest_jobs(args) -> None:
     if careers_update:
         c.setdefault("careers", {}).update({k: v for k, v in careers_update.items() if v})
     save_companies(data)
-    log(f"Ingest jobs for {c['name']}: +{fresh} new (total open {len(c['jobs'])})")
+    log(f"Ingest jobs for {c['name']}: accepted={accepted} (+{fresh} new), rejected_unverified={rejected_unverified}, rejected_closed={rejected_closed}, open_total={len(c['jobs'])}")
 
 
 def cmd_due(_args) -> None:
@@ -521,6 +544,60 @@ def cmd_refresh_tiers(_args) -> None:
     print("Tiers refreshed.")
 
 
+def cmd_prune_stale(args) -> None:
+    """Remove jobs that Claude has re-verified as no longer open.
+
+    Payload (JSON file):
+      {
+        "stale": {"<company-slug>": ["<job-id>", "<job-id>"]},
+        "reason": "optional reason string for the log"
+      }
+    Jobs are removed from `jobs` (so they no longer get scored) but their IDs
+    stay in `jobs_seen` so an unverified re-ingest can't add them back.
+    """
+    payload = json.loads(Path(args.file).read_text(encoding="utf-8"))
+    stale = payload.get("stale", {})
+    reason = payload.get("reason") or "verified closed by daily run"
+    data = load_companies()
+    total_removed = 0
+    for slug, ids in stale.items():
+        if slug not in data.get("companies", {}):
+            log(f"  prune-stale: unknown slug {slug}, skipping")
+            continue
+        c = data["companies"][slug]
+        before = len(c.get("jobs", []))
+        c["jobs"] = [j for j in c.get("jobs") or [] if j.get("id") not in set(ids)]
+        removed = before - len(c["jobs"])
+        total_removed += removed
+        if removed:
+            c.setdefault("stale_log", []).append({
+                "removed_ids": ids,
+                "reason": reason,
+                "at": datetime.now(timezone.utc).isoformat(),
+            })
+            log(f"  prune-stale: {c['name']} -{removed} stale jobs")
+    save_companies(data)
+    log(f"Prune-stale complete: {total_removed} jobs removed across {len(stale)} companies. Reason: {reason}")
+
+
+def cmd_list_jobs(_args) -> None:
+    """Print every open job currently in companies.json as compact JSON.
+    Used by the daily run to know which existing jobs need re-verification."""
+    data = load_companies()
+    out = []
+    for slug, c in data.get("companies", {}).items():
+        for j in c.get("jobs") or []:
+            out.append({
+                "slug": slug,
+                "company": c["name"],
+                "job_id": j.get("id"),
+                "title": j.get("title"),
+                "url": j.get("url"),
+                "verified_at": j.get("verified_at"),
+            })
+    print(json.dumps(out, indent=2))
+
+
 def cmd_export(_args) -> None:
     """Copy pipeline data into frontend/public/data/ for the React dashboard."""
     frontend_data = HERE / "frontend" / "public" / "data"
@@ -529,15 +606,13 @@ def cmd_export(_args) -> None:
     for d in [frontend_data, leads_out, logs_out]:
         d.mkdir(parents=True, exist_ok=True)
 
-    # companies.json + profile.json
     import shutil
     shutil.copy(COMPANIES_PATH, frontend_data / "companies.json")
     shutil.copy(PROFILE_PATH, frontend_data / "profile.json")
 
-    # Score all jobs and write per-date JSON leads
     profile = load_profile()
     data = load_companies()
-    all_scored: list[dict[str, Any]] = []
+    all_scored = []
     for slug, c in data.get("companies", {}).items():
         for j in c.get("jobs") or []:
             total, breakdown = score_job(j, c, profile)
@@ -555,7 +630,7 @@ def cmd_export(_args) -> None:
     max_leads = profile.get("scoring_thresholds", {}).get("max_leads_per_day", 10)
     qualified = sorted(
         [j for j in all_scored if j["score"] >= threshold],
-        key=lambda j: j["score"], reverse=True
+        key=lambda j: j["score"], reverse=True,
     )[:max_leads]
 
     today = date.today().isoformat()
@@ -568,9 +643,8 @@ def cmd_export(_args) -> None:
     }
     day_file.write_text(json.dumps(day_payload, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    # Merge with existing index or build fresh
     index_file = leads_out / "index.json"
-    existing_dates: list[dict[str, Any]] = []
+    existing_dates = []
     if index_file.exists():
         try:
             existing_dates = json.loads(index_file.read_text(encoding="utf-8")).get("dates", [])
@@ -586,8 +660,7 @@ def cmd_export(_args) -> None:
     }
     index_file.write_text(json.dumps(index_payload, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    # Recent logs
-    log_lines: list[str] = []
+    log_lines = []
     for lf in sorted(LOGS_DIR.glob("*.log"), reverse=True)[:3]:
         try:
             log_lines.extend(lf.read_text(encoding="utf-8").splitlines())
@@ -598,7 +671,7 @@ def cmd_export(_args) -> None:
         "last_updated": datetime.now(timezone.utc).isoformat(),
     }
     (logs_out / "recent.json").write_text(
-        json.dumps(logs_payload, indent=2, ensure_ascii=False), encoding="utf-8"
+        json.dumps(logs_payload, indent=2, ensure_ascii=False), encoding="utf-8",
     )
 
     log(f"Export: {len(qualified)} leads -> {day_file.name} | {len(log_lines)} log lines")
@@ -608,20 +681,15 @@ def cmd_publish(_args) -> None:
     """Export data then git add / commit / push to origin main."""
     cmd_export(_args)
 
-    def git(*args: str) -> str:
+    def git(*args):
         result = subprocess.run(
-            ["git", *args],
-            cwd=HERE,
-            capture_output=True,
-            text=True,
+            ["git", *args], cwd=HERE, capture_output=True, text=True,
         )
         if result.returncode != 0:
             raise RuntimeError(f"git {' '.join(args)} failed:\n{result.stderr.strip()}")
         return result.stdout.strip()
 
     today = date.today().isoformat()
-
-    # Stage only the files the pipeline touches
     git("add",
         "companies.json",
         "frontend/public/data/companies.json",
@@ -630,20 +698,17 @@ def cmd_publish(_args) -> None:
         "frontend/public/data/leads/index.json",
         "frontend/public/data/logs/recent.json",
     )
-
-    # Check if there's anything to commit
     status = git("status", "--porcelain")
     if not status:
         log("Publish: nothing changed, skipping commit.")
         return
-
     commit_msg = f"pipeline: daily update {today}"
     git("commit", "-m", commit_msg)
     git("push", "origin", "HEAD")
     log(f"Publish: pushed '{commit_msg}' to origin")
 
 
-# --------------------------------------------------------------------------
+# ---------------------------------------------------------------------------
 # CLI
 # ---------------------------------------------------------------------------
 def main() -> None:
@@ -665,6 +730,12 @@ def main() -> None:
     sub.add_parser("score-write").set_defaults(func=cmd_score_write)
     sub.add_parser("archive").set_defaults(func=cmd_archive)
     sub.add_parser("refresh-tiers").set_defaults(func=cmd_refresh_tiers)
+
+    ps = sub.add_parser("prune-stale")
+    ps.add_argument("--file", required=True)
+    ps.set_defaults(func=cmd_prune_stale)
+
+    sub.add_parser("list-jobs").set_defaults(func=cmd_list_jobs)
     sub.add_parser("export").set_defaults(func=cmd_export)
     sub.add_parser("publish").set_defaults(func=cmd_publish)
 
